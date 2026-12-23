@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "rexcess1ve",
+  "version": "1.0.0",
+  "name": "Rexcess1ve Client",
+  "description": "PvP HUD and visuals.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.rexcess1ve.RexClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
